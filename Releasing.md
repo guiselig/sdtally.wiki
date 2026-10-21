@@ -22,7 +22,7 @@ The release page is where the app's **See New Versions** button leads. The app i
 
 ## Checklist
 
-1. Bump `version` in `Cargo.toml` (and commit `Cargo.lock`), for example `chore: release 0.1.2 (beta)`.
+1. Bump `version` in `Cargo.toml` (and commit `Cargo.lock`), for example `chore: release 1.0.1`.
 2. Run the full test list: `cargo test --release`, `cargo clippy --release --all-targets -- -D warnings`, `swift test --package-path app`, `sh scripts/g9.sh`.
 3. Push to `main` and wait for CI to pass.
 4. Run `scripts/publicar.sh`.

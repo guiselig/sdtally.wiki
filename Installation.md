@@ -12,7 +12,7 @@ Intel Macs and macOS 14 or earlier are not supported. The binaries are built wit
 
 ## Option 1: GitHub Releases (app)
 
-1. Download `SDTally-<version>.dmg` from [Releases](https://github.com/guiselig/sdtally/releases). Versions 0.x are beta.
+1. Download `SDTally-<version>.dmg` from [Releases](https://github.com/guiselig/sdtally/releases).
 2. Open the disk image and drag `SDTally` to Applications.
 3. Open it. The first launch is blocked because the app is **not notarized** by Apple.
 4. Open **System Settings > Privacy & Security**, scroll to the message about SDTally and click **Open Anyway**. Confirm.
