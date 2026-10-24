@@ -57,7 +57,7 @@ Redaction replaces the user name and personal folder names. Known folders (such 
 
 | Permission | Why | Optional |
 |---|---|---|
-| Full Disk Access | Read folders macOS protects even from administrators | Yes, but the measurement is incomplete without it |
+| Full Disk Access | Read folders macOS protects even from administrators | No: without it the app shows only the steps to grant it (the CLI works without it, with an incomplete measurement) |
 | Administrator password | Run one full measurement as root | Yes |
 | Passwordless Root | Measure as root without a password | Yes. See [Passwordless Root helper](Passwordless-Root-helper) |
 | Notifications | Warn about fast disk growth or low free space | Yes |

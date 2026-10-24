@@ -1,18 +1,18 @@
 # First run and permissions
 
-SDTally asks for nothing until you click something. On first launch it shows a short welcome sheet (Welcome, what it does, how it does it, permissions). You can open it again with **SDTally > Welcome and Tips**.
+SDTally needs Full Disk Access before it does anything (see below). Apart from that, it asks for nothing until you click something. Once access is granted, it shows a short welcome sheet (Welcome, what it does, how it does it, permissions). You can open it again with **SDTally > Welcome and Tips**.
 
 All permissions are listed in **Settings** (⌘,), each with its current state, what it is for, what is lost without it, and a button.
 
-## 1. Full Disk Access
+## 1. Full Disk Access (required)
 
 **What it is for:** lets SDTally read folders that macOS hides even from administrators, such as Mail, Messages and Safari.
 
-**Without it:** those folders stay blocked and the measurement is marked incomplete (`no_full_disk_access`). macOS may also ask about Desktop, Documents and Downloads during a measurement.
+**Without it:** the app does not measure or read anything. The window and the menu bar show only the steps to grant it, and the app starts by itself as soon as access is on (it checks every 2 seconds). Without this rule, macOS would ask about each protected folder the app touches.
 
 **How:**
 
-1. In SDTally, open Settings and click **Open Privacy & Security** (or go to System Settings > Privacy & Security > Full Disk Access).
+1. In SDTally, click **Open Privacy & Security** (or go to System Settings > Privacy & Security > Full Disk Access).
 2. Turn on SDTally. If it is not in the list, add it with the + button.
 3. Quit and reopen SDTally if macOS asks you to.
 
@@ -20,7 +20,7 @@ macOS has no API to request this permission with a prompt; it has to be granted 
 
 Settings shows Full Disk Access twice: for the app now, and for the latest full measurement. If the app has it but the latest full measurement ran without it, a banner says so. Check the Full Disk Access list and measure again.
 
-**For the CLI**, grant Full Disk Access to your terminal app (Terminal, iTerm, and so on) instead.
+**For the CLI**, Full Disk Access stays optional: grant it to your terminal app (Terminal, iTerm, and so on). Without it the measurement is marked incomplete (`no_full_disk_access`).
 
 ## 2. Administrator password
 
